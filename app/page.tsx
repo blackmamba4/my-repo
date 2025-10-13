@@ -77,6 +77,12 @@ export default function Home() {
                 <a href="#usecases" className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200">
                   Use Cases
                 </a>
+                <Link href="/how-to-write-cover-letter" className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200">
+                  How to Write
+                </Link>
+                <Link href="/cover-letter-examples" className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200">
+                  Examples
+                </Link>
                 <a href="#pricing" className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200">
                   Pricing
                 </a>
@@ -122,6 +128,24 @@ export default function Home() {
             </p>
             <div className="w-px h-4 bg-gray-300 dark:bg-gray-700"></div>
             <div className="flex gap-6 text-xs">
+              <Link
+                href="/how-to-write-cover-letter"
+                className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200"
+              >
+                How to Write Cover Letters
+              </Link>
+              <Link
+                href="/cover-letter-examples"
+                className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200"
+              >
+                Cover Letter Examples
+              </Link>
+              <Link
+                href="/cover-letter-templates"
+                className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200"
+              >
+                Cover Letter Templates
+              </Link>
               <Link
                 href="/privacy"
                 className="text-gray-600 hover:text-gray-900 dark:text-gray-400 dark:hover:text-gray-100 transition-colors duration-200"

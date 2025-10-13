@@ -43,7 +43,10 @@ export async function updateSession(request: NextRequest) {
     path.startsWith("/auth/confirm") ||
     path === "/privacy" ||
     path === "/terms" ||
-    path === "/pricing";
+    path === "/pricing" ||
+    path === "/how-to-write-cover-letter" ||
+    path === "/cover-letter-examples" ||
+    path === "/cover-letter-templates";
 
   // our delete API must be reachable even when not logged in (it will 401 itself)
   const isAllowedApi =
